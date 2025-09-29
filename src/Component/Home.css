@@ -1,0 +1,69 @@
+ .banner-section{
+  background-position: center;
+  background-size: cover;
+  background-image: url('../assets/image/banner5.png');
+  height: 100vh;
+}
+.banner-content{
+  padding-top: 145px;
+  opacity: 0;
+  transform: translateX(-100px);
+  animation: content 1s forwards;
+}
+.auto-scroll-container {
+  overflow: hidden;
+  position: relative;
+}
+.auto-scroll {
+  animation: scroll-left 20s linear infinite;
+  width: max-content;
+}
+.auto-scroll-container:hover .auto-scroll {
+  animation-play-state: paused;
+}
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+ @keyframes content{
+   to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}  
+
+
+.brand-section {
+  overflow: hidden;
+}
+
+.logos {
+  white-space: nowrap; 
+  overflow: hidden;
+  position: relative;
+}
+
+.logos-slide {
+  display: inline-block;
+  animation: slide 25s linear infinite;
+}
+
+.logo-img {
+  height: 160px;
+  margin: 0 30px;
+  display: inline-block;
+}
+
+@keyframes slide {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

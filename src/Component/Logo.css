@@ -1,0 +1,47 @@
+
+ .logo-container {
+  background-color: #FF4F0F;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  gap: 20px; 
+  padding: 20px;
+  text-align: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  width: 150px; 
+}
+
+.logo-heading {
+  font-size: 24px;
+  color: white;
+  opacity: 0;
+  transform: translateX(100px);
+  animation: slideIn 2s forwards;
+  animation-delay: 1s;
+}
+
+@media screen and (max-width: 768px) {
+  .logo-container {
+    flex-direction: column;
+  }
+
+   .logo-heading {
+    transform: translateY(30px);
+    animation: slideDown 2s forwards;
+    animation-delay: 1s;
+  } 
+
+  @keyframes slideDown {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+} 
+
+ 

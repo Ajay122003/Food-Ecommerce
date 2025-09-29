@@ -1,0 +1,8 @@
+.offer-bg{
+  background-image: url('../assets/image/offer-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 80vh;
+  color: white;
+
+}
